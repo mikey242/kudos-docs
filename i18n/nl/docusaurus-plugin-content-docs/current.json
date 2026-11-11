@@ -10,5 +10,21 @@
   "sidebar.docsSidebar.category.Developers": {
     "message": "Ontwikkelaars",
     "description": "The label for category Developers in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Campaigns": {
+    "message": "Campagnes",
+    "description": "The label for category Campaigns in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Managing donations": {
+    "message": "Donaties beheren",
+    "description": "The label for category Managing donations in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Settings": {
+    "message": "Instellingen",
+    "description": "The label for category Settings in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Plus": {
+    "message": "Plus",
+    "description": "The label for category Plus in sidebar docsSidebar"
   }
 }
