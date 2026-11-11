@@ -8,7 +8,7 @@ sidebar_position: 2
 
 :::info
 
-The payment description and the frequency options for recurring donations used to be set with the `kudos_payment_description` and `kudos_frequency_options` filters. These filters no longer exist: both are now settings of each campaign, provided by [Kudos Donations Plus](../plus/plus.md).
+The `kudos_payment_description` and `kudos_frequency_options` filters no longer exist. Payments are now described with the transaction's title, and the frequency options for recurring donations are a setting of each campaign, provided by [Kudos Donations Plus](../plus/recurring-options.md).
 
 :::
 

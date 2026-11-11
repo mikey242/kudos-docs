@@ -12,6 +12,8 @@ sidebar_position: 1
 
 Kudos Donations Plus is a paid add-on that extends the base plugin with advanced reporting, customisation, and marketing tools.
 
+To get started, see [Licence and updates](./licence).
+
 ---
 
 ## Features
@@ -35,6 +37,14 @@ A WordPress block that lets you display a campaign's donation progress bar anywh
 ### [Newsletter Integration](./newsletter)
 
 Show an opt-in checkbox on the donation form and automatically subscribe donors to your mailing list. Supports Brevo, EmailOctopus, MailPoet, Mailchimp, and MailerLite.
+
+### [Floating donate button](./floating-button)
+
+Show a donate button in a corner of every page of your website, opening the donation form of the campaign you choose.
+
+### [Recurring donation options](./recurring-options)
+
+Choose per campaign which frequencies (yearly, quarterly, monthly) and durations donors can pick for recurring donations.
 
 ---
 

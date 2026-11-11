@@ -8,7 +8,7 @@ sidebar_position: 2
 
 :::info
 
-De betalingsomschrijving en de frequentie-opties voor terugkerende donaties werden vroeger ingesteld met de filters `kudos_payment_description` en `kudos_frequency_options`. Deze filters bestaan niet meer: beide zijn nu instellingen per campagne, die [Kudos Donations Plus](/docs/plus) toevoegt.
+De filters `kudos_payment_description` en `kudos_frequency_options` bestaan niet meer. Betalingen worden nu omschreven met de titel van de transactie, en de frequentie-opties voor terugkerende donaties zijn een instelling per campagne, die [Kudos Donations Plus](/docs/plus/recurring-options) toevoegt.
 
 :::
 
