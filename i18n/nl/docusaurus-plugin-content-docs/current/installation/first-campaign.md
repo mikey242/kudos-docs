@@ -14,7 +14,7 @@ Om je eerste campagne te maken, ga je naar de pagina **Campagnes** onder **Donat
 
 ![Lege Campagnes Pagina](../../../../../static/img/nl/campaigns-blank.png)
 
-Op deze pagina klik je op de knop **Nieuwe campagne**, onder de campagnetabel. Hiermee maak je een nieuwe campagne met alle **standaard** instellingen. Voor nu gaan we alleen een unieke naam invoeren bij de optie **Campagnenaam**. Als je klaar bent, klik je op de knop **Opslaan** in de header.
+Op deze pagina klik je rechtsboven in de header op de knop **Nieuwe campagne**. Hiermee maak je een nieuwe campagne met alle **standaard** instellingen. Voor nu gaan we alleen een unieke naam invoeren bij de optie **Campagnenaam**. Zodra je iets wijzigt, verschijnt onderaan het scherm een balk met **Niet-opgeslagen wijzigingen**; klik daarin op **Opslaan** om de campagne op te slaan (of op **Verwerpen** om je wijzigingen ongedaan te maken).
 
 ![Nieuwe Campagne Pagina](../../../../../static/img/nl/new-campaign.png)
 
@@ -45,7 +45,7 @@ Ga nu naar het **Pagina’s/Berichten** menu en bewerk de gewenste pagina. Plaat
 
 Blokken zijn de nieuwere manier om aangepaste inhoud toe te voegen aan je berichten/pagina’s/widgetgebieden, etc. Als je toegang hebt tot de [WordPress Blok Editor](https://wordpress.org/documentation/article/wordpress-block-editor/) op je website, dan kun je Blokken gebruiken.
 
-Om te beginnen, ga naar het **Pagina’s/Berichten** menu en bewerk de gewenste pagina. Plaats de cursor in de editor op de plek waar je het Kudos Donations-formulier wilt hebben. Klik op het **➕** icoon en zoek naar **Kudos Donations** en selecteer het.
+Om te beginnen, ga naar het **Pagina’s/Berichten** menu en bewerk de gewenste pagina. Plaats de cursor in de editor op de plek waar je het Kudos Donations-formulier wilt hebben. Klik op het **➕** icoon, zoek naar **Kudos** en selecteer het donatieformulier-blok van Kudos Donations.
 
 ![Blok Kiezer Dialoog](../../../../../static/img/nl/block-editor-choose-kudos.png)
 

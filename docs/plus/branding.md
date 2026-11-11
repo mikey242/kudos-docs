@@ -10,7 +10,7 @@ The **Branding** settings allow you to replace the default Kudos Donations brand
 
 ## Overview
 
-Branding options are found in the **Customise** tab of the Kudos Donations settings page. The settings apply globally across all campaigns.
+Branding options are found in the **★ Customise** tab of the Kudos Donations settings page. The settings apply globally across all campaigns.
 
 ## Custom Logo
 
@@ -21,7 +21,7 @@ You can upload or select an image from your WordPress Media Library to use as yo
 
 ### Selecting a logo
 
-1. Go to **Kudos Donations → Settings → Customise**.
+1. Go to **Donations → Settings → ★ Customise**.
 2. Under **Custom logo**, click **Select image**.
 3. Choose an existing image from your Media Library or upload a new one.
 4. Save your settings.
@@ -37,6 +37,6 @@ This gives your donation experience a cleaner, white-label appearance.
 
 ### Enabling
 
-1. Go to **Kudos Donations → Settings → Customise**.
-2. Under **Kudos Branding**, toggle **Hide Kudos branding** on.
+1. Go to **Donations → Settings → ★ Customise**.
+2. Under **Kudos branding**, toggle **Hide Kudos branding** on.
 3. Save your settings.

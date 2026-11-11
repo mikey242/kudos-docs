@@ -14,7 +14,7 @@ To create your first campaign you will need to visit the **Campaigns** page loca
 
 ![Empty Campaigns Page](../../static/img/en/campaigns-blank.png)
 
-From this page you will now want to click on the **New campaign** button located below the campaigns table. This will create a new campaign with all the **default** settings. For now, all we are going to do is give it a unique name under the **Campaign name** option. Once you are done, click the **Save** button located in the header.
+From this page click on the **New campaign** button in the header at the top right. This will create a new campaign with all the **default** settings. For now, all we are going to do is give it a unique name under the **Campaign name** option. As soon as you change something, a bar saying **Unsaved changes** appears at the bottom of the screen; click its **Save** button to save the campaign (or **Discard** to undo your changes).
 
 ![New Campaign Page](../../static/img/en/new-campaign.png)
 
@@ -54,7 +54,7 @@ Now go to the Pages/Posts menu and edit the desired page. Then place the cursor 
 
 Blocks are the newer way of adding custom content to your posts/pages/widget area etc. If you have access to the [WordPress Block Editor](https://wordpress.org/documentation/article/wordpress-block-editor/) on your website then you can use Blocks.
 
-To get started, go to the Pages/Posts menu and edit the desired page. Then place the cursor in the editor where you would like to place the Kudos Donations form. Click on the **➕** icon that appears and search for **Kudos Donations** and select it.
+To get started, go to the Pages/Posts menu and edit the desired page. Then place the cursor in the editor where you would like to place the Kudos Donations form. Click on the **➕** icon that appears, search for **Kudos** and select the **Donation Form** block.
 
 ![Block Picker Dialogue](../../static/img/en/block-editor-choose-kudos.png)
 

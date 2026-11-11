@@ -18,4 +18,5 @@ For maximum compatibility, most requirements are in line with those of WordPress
 ## Other
 
 You will also need an account with one of the supported payment providers:
-- **[Mollie](https://www.mollie.com/)**
+- **[Mollie](https://www.mollie.com/)** - for registered businesses and organisations
+- **[Stripe](https://stripe.com/)** - also for individuals and sole traders in supported countries

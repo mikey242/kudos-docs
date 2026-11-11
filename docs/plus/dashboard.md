@@ -4,32 +4,41 @@ sidebar_position: 1
 
 # Dashboard
 
-The **Dashboard** is a new admin page that gives you a quick overview of your donations and campaign performance at a glance.
+The **Dashboard** is a new admin page that gives you a quick overview of your donations at a glance.
 
 ---
 
 ## Overview
 
-When the Plus add-on is active, the Dashboard replaces the default Kudos Donations landing page in the WordPress admin. It aggregates data from all your campaigns and transactions into a set of visual charts and summary cards.
+When the Plus add-on is active, the Dashboard becomes the first page of the **Donations** menu. It brings together your paid donations from all campaigns in a set of summary cards and charts.
 
-## Score Cards
+## Date range and currency
 
-At the top of the Dashboard you will find a row of score cards showing key totals at a glance, such as the total amount donated, number of transactions, and number of active donors.
+At the top of the Dashboard you can choose the period to show: **Last week**, **Last 30 days**, **Last 3 months**, **Last 6 months**, **Last 12 months** or **All time**.
+
+If you receive donations in more than one currency, you can also choose which currency to show. Amounts in different currencies are never added together. Both choices are remembered the next time you open the Dashboard.
+
+## Summary cards
+
+- **Total** - the total amount donated in the chosen period.
+- **Average donation** - the average amount per donation.
+- **Donations** - the number of donations.
+- **Donors** - the number of different donors.
 
 ## Charts
 
-### Transactions over time
+### Transactions
 
-A line chart showing the number and value of donations over time, grouped by month. Useful for spotting trends in donation activity.
+A line chart of the number and value of donations over time, by month. Useful for spotting trends in donation activity.
 
-### Donations by campaign
+### Top campaigns
 
-A bar chart breaking down the total donations received per campaign so you can see which campaigns are performing best.
+A pie chart of the five campaigns that raised the most in the chosen period, so you can see which campaigns are performing best.
 
-### Donors by country
+### Top donors
 
-A pie chart showing the geographic spread of your donors based on the country recorded at the time of donation.
+A bar chart of the five donors who have given the most in the chosen period.
 
-## Customising the layout
+## Copying to the clipboard
 
-You can adjust the number of columns used to display the charts and hide any charts you do not need. These preferences are saved automatically and persist between sessions.
+You can copy the whole Dashboard, or a single chart, to the clipboard as an image, for example to paste it into a report or an email to your board.

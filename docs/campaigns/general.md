@@ -18,7 +18,7 @@ The campaign name is used for identifying your campaign throughout the plugin. W
 
 ### Currency
 
-This indicates the currency that donations will be made in and is currently dictated by those [supported by Mollie](https://docs.mollie.com/docs/multicurrency).
+This indicates the currency that donations will be made in. The available currencies depend on your payment provider: see the currencies supported by [Mollie](https://docs.mollie.com/docs/multicurrency) and [Stripe](https://docs.stripe.com/currencies).
 
 :::note
 

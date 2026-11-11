@@ -2,7 +2,7 @@
 sidebar_position: 2
 ---
 
-# Actions
+# Acties
 
 ---
 
@@ -17,7 +17,6 @@ function kudos_on_upgrade( string $plugin ) {
 add_action( 'kudos_donations_upgraded', 'kudos_on_upgrade' );
 ```
 
-
 ### kudos_submit_payment
 
 Deze actie wordt uitgevoerd direct nadat een betaling is ingediend. Hiermee krijg je toegang tot de ingediende formuliergegevens.
@@ -31,7 +30,7 @@ add_action( 'kudos_submit_payment', 'kudos_on_payment_submit' );
 
 ### kudos_mailer_send
 
-Deze actie wordt geactiveerd telkens wanneer de plugin een e-mail verzendt.
+Deze actie wordt geactiveerd telkens wanneer de plugin een e-mail verstuurt.
 
 ```php title="functions.php"
 function kudos_on_email_send( string $to, string $subject, string $body, array $attachment ) {
@@ -42,7 +41,7 @@ add_action( 'kudos_mailer_send', 'kudos_on_email_send', 10, 4 );
 
 ### kudos_$\{vendor_name}_webhook_requested
 
-Wordt geactiveerd wanneer de webhook van de huidige provider wordt opgevraagd. $vendor_name is de naam van de provider. In het onderstaande voorbeeld is dit `mollie`. Geeft toegang tot het WP_REST_Request-object.
+Wordt geactiveerd wanneer de webhook van een betaalprovider wordt aangeroepen. `$vendor_name` is de slug van de provider: `mollie` of `stripe`. Geeft toegang tot het WP_REST_Request-object.
 
 ```php title="functions.php"
 function kudos_on_webhook_request( \WP_REST_Request $request ) {
@@ -53,35 +52,76 @@ add_action( 'kudos_mollie_webhook_requested', 'kudos_on_webhook_request' );
 
 ### kudos_transaction_$\{payment_status}
 
-Wordt geactiveerd telkens wanneer de betalingsstatus van een transactie verandert naar de opgegeven status. $payment_status is de nieuwe status. In het onderstaande voorbeeld verandert de status naar `paid`.
+Wordt geactiveerd wanneer de betaalstatus van een transactie verandert naar de opgegeven status. `$payment_status` is de nieuwe status, zoals `paid`, `failed`, `cancelled` of `expired`; het voorbeeld hieronder reageert op `paid`. De tweede parameter is de slug van de betaalprovider (`mollie` of `stripe`).
 
 ```php title="functions.php"
-function kudos_on_transaction_paid( int $transaction_id ) {
+function kudos_on_transaction_paid( int $transaction_id, string $vendor ) {
     // Je eigen code hier.
 }
-add_action( 'kudos_transaction_paid', 'kudos_on_transaction_paid' );
+add_action( 'kudos_transaction_paid', 'kudos_on_transaction_paid', 10, 2 );
+```
+
+### kudos_transaction_refunded
+
+Wordt geactiveerd wanneer de betaalprovider meldt dat een transactie is terugbetaald. De tweede parameter is de slug van de betaalprovider.
+
+```php title="functions.php"
+function kudos_on_transaction_refunded( int $transaction_id, string $vendor ) {
+    // Je eigen code hier.
+}
+add_action( 'kudos_transaction_refunded', 'kudos_on_transaction_refunded', 10, 2 );
+```
+
+### kudos_subscription_created
+
+Wordt geactiveerd wanneer de eerste terugkerende betaling van een donateur is geslaagd en het abonnement is aangemaakt.
+
+```php title="functions.php"
+function kudos_on_subscription_created( int $subscription_id, ?int $donor_id ) {
+    // Je eigen code hier.
+}
+add_action( 'kudos_subscription_created', 'kudos_on_subscription_created', 10, 2 );
+```
+
+### kudos_subscription_cancelled
+
+Wordt geactiveerd wanneer een abonnement wordt opgezegd: door de donateur (via de link in het ontvangstbewijs), door jou in de beheeromgeving, of bij de betaalprovider.
+
+```php title="functions.php"
+function kudos_on_subscription_cancelled( int $subscription_id, ?int $donor_id ) {
+    // Je eigen code hier.
+}
+add_action( 'kudos_subscription_cancelled', 'kudos_on_subscription_cancelled', 10, 2 );
 ```
 
 ## Alleen voor gevorderd gebruik
 
 :::warning
 
-Deze acties zijn niet bedoeld voor extern gebruik en we ondersteunen het gebruik ervan momenteel niet.
+Deze acties zijn niet bedoeld voor extern gebruik en worden momenteel niet ondersteund.
 
 :::
 
 ### kudos_container_ready
 
-Wordt geactiveerd wanneer de container klaar is.
+Deze actie wordt geactiveerd wanneer de container klaar is.
+
 ### kudos_donations_loaded
 
-Wordt geactiveerd wanneer alle services zijn geladen.
+Deze actie wordt geactiveerd wanneer alle services klaar zijn.
+
 ### kudos_donations_activated
 
-Wordt geactiveerd wanneer de plugin wordt geactiveerd.
+Deze actie wordt geactiveerd wanneer de plugin wordt geactiveerd.
+
 ### kudos_donations_deactivated
 
-Wordt geactiveerd wanneer de plugin wordt gedeactiveerd.
-### kudos_post_saved
+Deze actie wordt geactiveerd wanneer de plugin wordt gedeactiveerd.
 
-Wordt geactiveerd wanneer een nieuwe Kudos-gerelateerde post (donateur, transactie, abonnement) wordt aangemaakt of bijgewerkt.
+### kudos_licence_activated
+
+Deze actie wordt geactiveerd wanneer een licentiesleutel voor Kudos Donations Plus is geactiveerd.
+
+### kudos_clear_all_cache
+
+Deze actie wordt geactiveerd wanneer de caches van de plugin worden gewist met de knop **Clear all cache** op de debugpagina van Kudos.

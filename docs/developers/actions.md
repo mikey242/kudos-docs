@@ -41,7 +41,7 @@ add_action( 'kudos_mailer_send', 'kudos_on_email_send', 10, 4 );
 
 ### kudos_$\{vendor_name}_webhook_requested
 
-Triggered when the webhook for the current vendor is requested. $vendor_name is the name of the vendor and in the example below it is `mollie`. Gives access to the WP_REST_Request object.
+Triggered when the webhook for a payment provider is requested. `$vendor_name` is the provider's slug: `mollie` or `stripe`. Gives access to the WP_REST_Request object.
 
 ```php title="functions.php"
 function kudos_on_webhook_request( \WP_REST_Request $request ) {
@@ -52,13 +52,46 @@ add_action( 'kudos_mollie_webhook_requested', 'kudos_on_webhook_request' );
 
 ### kudos_transaction_$\{payment_status}
 
-Triggered whenever the payment status for a transaction changes to the specified status. $payment_status is the new status, the example below shows this changing to `paid`.
+Triggered whenever the payment status for a transaction changes to the specified status. `$payment_status` is the new status, such as `paid`, `failed`, `cancelled` or `expired`; the example below handles `paid`. The second parameter is the payment provider's slug (`mollie` or `stripe`).
 
 ```php title="functions.php"
-function kudos_on_transaction_paid( int $transaction_id ) {
+function kudos_on_transaction_paid( int $transaction_id, string $vendor ) {
     // Your custom code here.
 }
-add_action( 'kudos_transaction_paid', 'kudos_on_transaction_paid' );
+add_action( 'kudos_transaction_paid', 'kudos_on_transaction_paid', 10, 2 );
+```
+
+### kudos_transaction_refunded
+
+Triggered when the payment provider reports that a transaction has been refunded. The second parameter is the payment provider's slug.
+
+```php title="functions.php"
+function kudos_on_transaction_refunded( int $transaction_id, string $vendor ) {
+    // Your custom code here.
+}
+add_action( 'kudos_transaction_refunded', 'kudos_on_transaction_refunded', 10, 2 );
+```
+
+### kudos_subscription_created
+
+Triggered when a donor's first recurring payment has succeeded and their subscription has been created.
+
+```php title="functions.php"
+function kudos_on_subscription_created( int $subscription_id, ?int $donor_id ) {
+    // Your custom code here.
+}
+add_action( 'kudos_subscription_created', 'kudos_on_subscription_created', 10, 2 );
+```
+
+### kudos_subscription_cancelled
+
+Triggered when a subscription is cancelled, whether by the donor (using the link in their receipt), by you in the admin, or at the payment provider.
+
+```php title="functions.php"
+function kudos_on_subscription_cancelled( int $subscription_id, ?int $donor_id ) {
+    // Your custom code here.
+}
+add_action( 'kudos_subscription_cancelled', 'kudos_on_subscription_cancelled', 10, 2 );
 ```
 
 ## Advanced use only
@@ -72,9 +105,11 @@ These actions are not intended for external use and we do not currently support 
 ### kudos_container_ready
 
 This action is triggered when the container is ready.
+
 ### kudos_donations_loaded
 
 This action is triggered when all services are ready.
+
 ### kudos_donations_activated
 
 This action is triggered when the plugin is activated.
@@ -83,6 +118,10 @@ This action is triggered when the plugin is activated.
 
 This action is triggered when the plugin is de-activated.
 
-### kudos_post_saved
+### kudos_licence_activated
 
-This action is triggered when a new Kudos related post (donor, transaction, subscription) is either created or updated.
+This action is triggered when a Kudos Donations Plus licence key has been activated.
+
+### kudos_clear_all_cache
+
+This action is triggered when the plugin's caches are cleared with the **Clear all cache** button on the Kudos Debug page.

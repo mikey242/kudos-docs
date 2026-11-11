@@ -12,10 +12,11 @@ Voor maximale compatibiliteit liggen de meeste vereisten in lijn met die van Wor
 
 ## Server
 
-- **WordPress:** Minimale versie 6.6
+- **WordPress:** Minimale versie 6.9
 - **PHP:** Minimale versie 7.4
 
 ## Overige
 
-Je hebt ook een account nodig bij een van de ondersteunde betalingsproviders:
-- **[Mollie](https://www.mollie.com/)**
+Je hebt ook een account nodig bij een van de ondersteunde betaalproviders:
+- **[Mollie](https://www.mollie.com/)** - voor geregistreerde bedrijven en organisaties
+- **[Stripe](https://stripe.com/)** - ook voor particulieren en zzp'ers in ondersteunde landen
