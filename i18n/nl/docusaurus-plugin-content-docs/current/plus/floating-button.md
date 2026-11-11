@@ -10,20 +10,20 @@ De **zwevende donatieknop** toont een donatieknop in een hoek van elke pagina va
 
 ## Instellen
 
-1. Ga naar **Donaties → Instellingen → ★ Floating button**.
-2. Zet **Enable floating button** aan.
+1. Ga naar **Donaties → Instellingen → ★ Zwevende knop**.
+2. Zet **Zwevende knop inschakelen** aan.
 3. Kies de **Campagne** die de knop opent.
-4. Wijzig desgewenst de **Knop tekst**; standaard is dat *Donate*.
+4. Wijzig desgewenst de **Knoptekst**; standaard is dat *Donate*.
 5. Sla je instellingen op.
 
 De knop verschijnt pas als er een campagne is gekozen en je [betaalprovider](/docs/installation/payment-provider) klaar is.
 
 ## Positie
 
-### Position
+### Positie
 
-Kies de hoek waarin de knop verschijnt: **Bottom right** (rechtsonder, de standaard), **Bottom left** (linksonder), **Top right** (rechtsboven) of **Top left** (linksboven).
+Kies de hoek waarin de knop verschijnt: **Rechtsonder** (de standaard), **Linksonder**, **Rechtsboven** of **Linksboven**.
 
 ### Horizontale en verticale afstand
 
-De afstand tot de zijkant en tot de boven- of onderkant van het scherm (**Horizontal offset** en **Vertical offset**), als CSS-lengte zoals `20px` of `2rem`. Beide zijn standaard `18px`; die waarde wordt ook gebruikt als een ingevulde waarde niet te lezen is.
+De afstand tot de zijkant en tot de boven- of onderkant van het scherm (**Horizontale afstand** en **Verticale afstand**), als CSS-lengte zoals `20px` of `2rem`. Beide zijn standaard `18px`; die waarde wordt ook gebruikt als een ingevulde waarde niet te lezen is.

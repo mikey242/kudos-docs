@@ -23,13 +23,13 @@ Als de nieuwsbrief aan staat, toont het donatieformulier een aanvinkvak. Vinkt e
 ## Instellen
 
 1. Ga naar **Donaties → Instellingen → ★ Nieuwsbrief**.
-2. Klik onder **Newsletter provider** op de knop om een provider te kiezen, selecteer je provider en klik op **Opslaan**. (Later wissel je met **Provider wijzigen**.)
-3. Vul in het paneel dat verschijnt de **API Key** van je provider in en sla je instellingen op. Kudos Donations Plus haalt dan je lijsten op bij de provider.
-4. Kies de lijst waaraan nieuwe aanmeldingen worden toegevoegd (afhankelijk van de provider **Audience**, **List** of **Group**).
-5. Zet **Enable** onder **Newsletter provider** aan om het aanvinkvak op je donatieformulieren te tonen.
+2. Klik onder **Nieuwsbriefprovider** op de knop om een provider te kiezen, selecteer je provider en klik op **Opslaan**. (Later wissel je met **Provider wijzigen**.)
+3. Vul in het paneel dat verschijnt de **API-sleutel** van je provider in en sla je instellingen op. Kudos Donations Plus haalt dan je lijsten op bij de provider.
+4. Kies de lijst waaraan nieuwe aanmeldingen worden toegevoegd (afhankelijk van de provider **Audience**, **Lijst** of **Groep**).
+5. Zet **Inschakelen** onder **Nieuwsbriefprovider** aan om het aanvinkvak op je donatieformulieren te tonen.
 6. Pas desgewenst de **Aanvinkvak-tekst** aan en sla je instellingen op.
 
-Voeg je later lijsten toe of wijzig je ze bij je provider, klik dan op de knop **Refresh** naast de lijst om ze opnieuw op te halen. **Reset** wist de opgeslagen API-sleutel, bijvoorbeeld om een ander account te koppelen.
+Voeg je later lijsten toe of wijzig je ze bij je provider, klik dan op de knop **vernieuwen** naast de lijst om ze opnieuw op te halen. Met de knop **resetten** wis je de opgeslagen API-sleutel, bijvoorbeeld om een ander account te koppelen.
 
 ## Aanvinkvak-tekst
 
@@ -41,15 +41,15 @@ Zie de documentatie van je provider om te zien waar je je API-sleutel vindt.
 
 ### Brevo
 
-Vereist een **Brevo API-sleutel**. Kies de **List** waaraan aanmeldingen worden toegevoegd; de naam wordt opgeslagen als voor- en achternaam.
+Vereist een **Brevo API-sleutel**. Kies de **Lijst** waaraan aanmeldingen worden toegevoegd; de naam wordt opgeslagen als voor- en achternaam.
 
 ### EmailOctopus
 
-Vereist een **EmailOctopus API-sleutel**. Kies de **List** waaraan aanmeldingen worden toegevoegd; de naam wordt opgeslagen als voor- en achternaam. Stel desgewenst een **Tag** in die aan elk nieuw contact wordt toegevoegd (standaard: `kudos-donations`).
+Vereist een **EmailOctopus API-sleutel**. Kies de **Lijst** waaraan aanmeldingen worden toegevoegd; de naam wordt opgeslagen als voor- en achternaam. Stel desgewenst een **Tag** in die aan elk nieuw contact wordt toegevoegd (standaard: `kudos-donations`).
 
 ### MailPoet
 
-MailPoet is een WordPress-plugin, dus er is geen API-sleutel nodig: Kudos Donations Plus werkt direct samen met MailPoet als het op dezelfde site is geïnstalleerd en actief is. Kies de **List** waaraan aanmeldingen worden toegevoegd.
+MailPoet is een WordPress-plugin, dus er is geen API-sleutel nodig: Kudos Donations Plus werkt direct samen met MailPoet als het op dezelfde site is geïnstalleerd en actief is. Kies de **Lijst** waaraan aanmeldingen worden toegevoegd.
 
 ### Mailchimp
 
@@ -57,7 +57,7 @@ Vereist een **Mailchimp API-sleutel**. Kies de **Audience** waaraan aanmeldingen
 
 ### MailerLite
 
-Vereist een **MailerLite API-sleutel**. Kies de **Group** waaraan aanmeldingen worden toegevoegd.
+Vereist een **MailerLite API-sleutel**. Kies de **Groep** waaraan aanmeldingen worden toegevoegd.
 
 ## Hoe aanmeldingen werken
 

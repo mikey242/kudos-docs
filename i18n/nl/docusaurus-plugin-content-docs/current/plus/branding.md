@@ -38,5 +38,5 @@ Zo krijgen je donateurs een rustiger donatie-ervaring in je eigen stijl.
 ### Inschakelen
 
 1. Ga naar **Donaties → Instellingen → ★ Aanpassen**.
-2. Zet onder **Kudos branding** de optie **Kudos-huisstijl verbergen** aan.
+2. Zet onder **Kudos-huisstijl** de optie **Kudos-huisstijl verbergen** aan.
 3. Sla je instellingen op.

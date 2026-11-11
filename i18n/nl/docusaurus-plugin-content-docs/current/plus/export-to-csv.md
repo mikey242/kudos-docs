@@ -10,7 +10,7 @@ Met **Exporteren naar CSV** download je je gegevens uit Kudos Donations als CSV-
 
 ## Overzicht
 
-Als de Plus-add-on actief is, staat er een knop **Export** in de kop van de volgende beheerpagina's:
+Als de Plus-add-on actief is, staat er een knop **Exporteren** in de kop van de volgende beheerpagina's:
 
 - **Campagnes**
 - **Transacties**
@@ -25,7 +25,7 @@ Gedownloade bestanden krijgen automatisch een naam met het soort gegevens en de 
 
 ## Filteren voor het exporteren
 
-Je kunt de geëxporteerde gegevens beperken door filters in te stellen op de lijstpagina voordat je op **Export** klikt. Alleen de gegevens die in je huidige weergave staan, komen in het bestand.
+Je kunt de geëxporteerde gegevens beperken door filters in te stellen op de lijstpagina voordat je op **Exporteren** klikt. Alleen de gegevens die in je huidige weergave staan, komen in het bestand.
 
 ## Formules
 
@@ -33,6 +33,6 @@ Namen, adressen en berichten komen van het openbare donatieformulier. Zodat een 
 
 :::note
 
-De knop Export is uitgeschakeld als je Plus-licentie niet actief is.
+De knop Exporteren is uitgeschakeld als je Plus-licentie niet actief is.
 
 :::

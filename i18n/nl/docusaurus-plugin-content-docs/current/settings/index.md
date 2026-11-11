@@ -8,6 +8,6 @@ De instellingen die voor alle campagnes gelden, vind je onder **Donaties → Ins
 - **Plus** - je licentie voor Kudos Donations Plus. Zie [Licentie en updates](/docs/plus/licence).
 - **Help** - links naar ondersteuning, en [geavanceerde instellingen](./advanced.md).
 
-Met Kudos Donations Plus komen de tabbladen **★ Nieuwsbrief**, **★ Aanpassen** en **★ Floating button** erbij; zie de pagina's over [Plus](/docs/plus).
+Met Kudos Donations Plus komen de tabbladen **★ Nieuwsbrief**, **★ Aanpassen** en **★ Zwevende knop** erbij; zie de pagina's over [Plus](/docs/plus).
 
 Na het wijzigen van een instelling klik je op **Opslaan** in de balk **Niet-opgeslagen wijzigingen** onderaan het scherm.
