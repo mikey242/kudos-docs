@@ -31,11 +31,11 @@ On a translated page, the donation form shows the campaign's text in that page's
 
 ### WPML
 
-Go to **WPML → String Translation** and choose the domain **kudos-donations-campaign-ID**, where *ID* is the campaign's ID, as shown in its shortcode. Translate each string into your other languages.
+Go to **WPML → String Translation** and choose the domain **kudos-donations-campaign-ID**, where *ID* is the campaign's ID, shown next to its name under **Donations → Campaigns**. Translate each string into your other languages.
 
 ### Polylang
 
-Go to **Languages → Translations** and choose the group **kudos-donations-campaign-ID**, where *ID* is the campaign's ID, as shown in its shortcode. Enter a translation for each string and save.
+Go to **Languages → Translations** and choose the group **kudos-donations-campaign-ID**, where *ID* is the campaign's ID, shown next to its name under **Donations → Campaigns**. Enter a translation for each string and save.
 
 :::note
 

@@ -31,11 +31,11 @@ Op een vertaalde pagina toont het donatieformulier de teksten van de campagne in
 
 ### WPML
 
-Ga naar **WPML → String Translation** en kies het domein **kudos-donations-campaign-ID**, waarbij *ID* het ID van de campagne is, zoals in de shortcode ervan. Vertaal elke tekst in je andere talen.
+Ga naar **WPML → String Translation** en kies het domein **kudos-donations-campaign-ID**, waarbij *ID* het ID van de campagne is, dat naast de naam staat onder **Donaties → Campagnes**. Vertaal elke tekst in je andere talen.
 
 ### Polylang
 
-Ga naar **Talen → Vertalingen** en kies de groep **kudos-donations-campaign-ID**, waarbij *ID* het ID van de campagne is, zoals in de shortcode ervan. Vul voor elke tekst een vertaling in en sla op.
+Ga naar **Talen → Vertalingen** en kies de groep **kudos-donations-campaign-ID**, waarbij *ID* het ID van de campagne is, dat naast de naam staat onder **Donaties → Campagnes**. Vul voor elke tekst een vertaling in en sla op.
 
 :::note
 
