@@ -94,6 +94,28 @@ function kudos_on_subscription_cancelled( int $subscription_id, ?int $donor_id )
 add_action( 'kudos_subscription_cancelled', 'kudos_on_subscription_cancelled', 10, 2 );
 ```
 
+### kudos_$\{entity}_saved
+
+Triggered after a campaign, transaction, donor or subscription has been created or updated. `$entity` is `campaign`, `transaction`, `donor` or `subscription`. Gives access to the ID of the saved item.
+
+```php title="functions.php"
+function kudos_on_campaign_saved( int $campaign_id ) {
+    // Your custom code here.
+}
+add_action( 'kudos_campaign_saved', 'kudos_on_campaign_saved' );
+```
+
+### kudos_$\{entity}_deleted
+
+Triggered after a campaign, transaction, donor or subscription has been deleted. `$entity` is `campaign`, `transaction`, `donor` or `subscription`. Gives access to the ID of the deleted item.
+
+```php title="functions.php"
+function kudos_on_campaign_deleted( int $campaign_id ) {
+    // Your custom code here.
+}
+add_action( 'kudos_campaign_deleted', 'kudos_on_campaign_deleted' );
+```
+
 ## Advanced use only
 
 :::warning

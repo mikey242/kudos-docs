@@ -4,7 +4,7 @@ sidebar_position: 6
 
 # Floating donate button
 
-The **Floating donate button** shows a donate button in a corner of every page of your website. Clicking it opens the donation form of the campaign you choose.
+The **Floating donate button** shows a donate button in a corner of the pages of your website. Clicking it opens the donation form of the campaign you choose.
 
 ---
 
@@ -12,9 +12,12 @@ The **Floating donate button** shows a donate button in a corner of every page o
 
 1. Go to **Donations → Settings → ★ Floating button**.
 2. Turn on **Enable floating button**.
-3. Choose the **Campaign** the button opens.
-4. Optionally change the **Button label**, which defaults to *Donate*.
-5. Save your settings.
+3. Under **Show on**, choose **All pages**, or **Selected pages** and pick the posts and pages under **Posts and pages**.
+4. Choose the **Campaign** the button opens.
+5. Optionally change the **Button label**, which defaults to *Donate*.
+6. Save your settings.
+
+Pages without the button don't load the donation scripts, unless they also contain a donation form.
 
 The button only appears once a campaign is chosen and your [payment provider](/docs/installation/payment-provider) is ready.
 

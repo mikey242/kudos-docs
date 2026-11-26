@@ -6,6 +6,8 @@ sidebar_position: 4
 
 Before you can start receiving donations you will need to create a campaign. Campaigns provide a way of organising your donations into specific projects or goals. Each campaign can be heavily customised to suit your requirements, however in this quick guide we will leave most things as their default setting. For many people, one campaign may be enough, however if you would like a way to split your donations into groups then multiple campaigns can make this much easier.
 
+New installations already come with a ready-to-use campaign. You can use that one and skip straight to [placing the form on your website](#placing-the-form-on-your-website), or create your own as described below.
+
 ---
 
 ## Creating a campaign
@@ -40,7 +42,7 @@ The following attributes are available:
 | Attribute | Default | Description |
 |-----------|---------|-------------|
 | `campaign_id` | _(none)_ | The ID of the campaign to use |
-| `button_label` | `Donate now` | The text shown on the donate button |
+| `button_label` | `Donate now` | The text shown on the donate button. When left out, *Donate now* is shown in the page's language |
 | `type` | `button` | Display as a `button` or inline `form` |
 | `alignment` | `left` | Horizontal alignment: `left`, `center`, or `right` |
 
@@ -58,7 +60,7 @@ To get started, go to the Pages/Posts menu and edit the desired page. Then place
 
 ![Block Picker Dialogue](../../static/img/en/block-editor-choose-kudos.png)
 
-Now choose the campaign you just created on the sidebar on the right hand side. You can also set the button label, display type (button or inline form), and alignment from the block settings panel. That's it — click save and your donate button will appear on the page.
+Now choose the campaign you just created on the sidebar on the right hand side. You can also set the button label, display type (button or inline form), and alignment from the block settings panel. Leave the button label empty to show *Donate now* in the page's language. That's it — click save and your donate button will appear on the page.
 
 ## Next step
 

@@ -29,7 +29,7 @@ Als de nieuwsbrief aan staat, toont het donatieformulier een aanvinkvak. Vinkt e
 5. Zet **Inschakelen** onder **Nieuwsbriefprovider** aan om het aanvinkvak op je donatieformulieren te tonen.
 6. Pas desgewenst de **Aanvinkvak-tekst** aan en sla je instellingen op.
 
-Voeg je later lijsten toe of wijzig je ze bij je provider, klik dan op de knop **vernieuwen** naast de lijst om ze opnieuw op te halen. Met de knop **resetten** wis je de opgeslagen API-sleutel, bijvoorbeeld om een ander account te koppelen.
+Voeg je later lijsten toe of wijzig je ze bij je provider, klik dan op de knop **vernieuwen** naast de lijst om ze opnieuw op te halen. Een opgeslagen API-sleutel wordt als opgeslagen getoond, niet voluit. Met de knop **resetten** wis je na bevestiging de opgeslagen API-sleutel en de lijsten van de provider, bijvoorbeeld om een ander account te koppelen.
 
 ## Aanvinkvak-tekst
 

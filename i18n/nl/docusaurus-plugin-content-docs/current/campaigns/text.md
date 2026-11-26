@@ -19,3 +19,9 @@ De grotere tekst bovenaan elk onderdeel.
 ## Tekst
 
 De kleinere tekst met een korte beschrijving van het onderdeel.
+
+:::tip
+
+Op een meertalige website kun je deze teksten vertalen met WPML of Polylang. Zie [Meertalige websites](./translating.md).
+
+:::

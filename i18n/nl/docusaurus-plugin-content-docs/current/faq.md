@@ -24,6 +24,10 @@ Mollie en Stripe. Welke betaalmethoden je donateurs kunnen gebruiken, hangt af v
 
 Je kunt Kudos Donations gebruiken in elk land dat je betaalprovider ondersteunt. Zie de landen die worden ondersteund door [Mollie](https://help.mollie.com/hc/nl/articles/115002116105) en [Stripe](https://stripe.com/global).
 
+### Werkt Kudos Donations op meertalige websites?
+
+Ja, met WPML of Polylang. Eén campagne werkt in alle talen, zodat de donaties en het doel bij elkaar blijven, en de teksten ervan kun je vertalen. Zie [Meertalige websites](/docs/campaigns/translating).
+
 ## Problemen oplossen
 
 ### Het donatieformulier verschijnt niet op mijn pagina

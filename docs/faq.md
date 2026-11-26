@@ -24,6 +24,10 @@ Mollie and Stripe. The payment methods available to your donors depend on your p
 
 You can use Kudos Donations in any country supported by your payment provider. See the countries supported by [Mollie](https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollies-services-in-my-country-) and [Stripe](https://stripe.com/global).
 
+### Does Kudos Donations work on multilingual sites?
+
+Yes, with WPML or Polylang. One campaign works in every language, so donations and the goal stay together, and its text can be translated. See [Multilingual sites](/docs/campaigns/translating).
+
 ## Troubleshooting
 
 ### The donation form doesn't appear on my page

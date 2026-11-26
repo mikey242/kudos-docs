@@ -13,9 +13,11 @@ Zodra je Kudos Donations hebt [geïnstalleerd](./install.md) en geactiveerd, is 
 Ga naar het menu **Donaties** in de WordPress-beheeromgeving. Bovenaan helpt een banner je stap voor stap op weg:
 
 1. **Kies een betaalprovider** - kies Mollie of Stripe.
-2. **Voer live API-sleutel in** - zodat Kudos Donations met je account kan communiceren.
-3. **Overschakelen naar livemodus** - zodra je hebt gecontroleerd dat alles werkt.
-4. **Maak een campagne aan** - zie [Je eerste campagne](./first-campaign.md).
+2. **Koppel Mollie** (of **Koppel Stripe**) - voeg een test-API-sleutel toe om alles uit te proberen voordat je live gaat.
+3. **Voeg toe aan je website** - plaats het donatieformulier op een pagina, zie [Je eerste campagne](./first-campaign.md). Deze stap is voltooid zodra het formulier op je website verschijnt.
+4. **Ga live** - doe een testdonatie om te controleren of alles werkt, voeg daarna je live API-sleutel toe zodra je account is geverifieerd en schakel over naar livemodus.
+
+Nieuwe installaties bevatten al een campagne die klaar is voor gebruik, zodat je het formulier meteen op je website kunt plaatsen en een testdonatie kunt doen.
 
 Als je op een stap klikt, ga je direct naar de juiste plek in de instellingen. Alle betaalinstellingen vind je ook onder **Donaties > Instellingen > Betaling**.
 
@@ -93,4 +95,4 @@ Met Stripe zijn terugkerende betalingen op alle accounts beschikbaar.
 
 ## Volgende stap
 
-Zodra je provider gekoppeld is en in livemodus staat, kun je [je eerste campagne aanmaken](./first-campaign.md).
+Zodra je provider gekoppeld is, kun je [het donatieformulier op je website plaatsen](./first-campaign.md).

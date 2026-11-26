@@ -14,6 +14,8 @@ Te vinden onder **Donaties → Instellingen → E-mail**.
 
 Als dit aan staat, krijgt de donateur na het voltooien van de betaling een ontvangstbewijs per e-mail, met het pdf-ontvangstbewijs als bijlage. Een donateur krijgt alleen een ontvangstbewijs als het donatieformulier om een e-mailadres heeft gevraagd.
 
+De e-mail en het ontvangstbewijs zijn in de taal van de pagina waarop de donateur heeft gedoneerd, zolang Kudos Donations in die taal vertaald is. Zie [Meertalige websites](/docs/campaigns/translating).
+
 ### Toon campagnenaam
 
 Toont de naam van de campagne in de e-mail met het ontvangstbewijs.

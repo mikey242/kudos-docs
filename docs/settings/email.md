@@ -14,6 +14,8 @@ Found under **Donations → Settings → Email**.
 
 When enabled, the donor receives a receipt by email once their payment has been completed, with the PDF receipt attached. A donor only receives a receipt if the donation form asked for their email address.
 
+The email and receipt are in the language of the page the donor used to donate, as long as Kudos Donations has been translated into that language. See [Multilingual sites](/docs/campaigns/translating).
+
 ### Show campaign name
 
 Shows the name of the campaign in the receipt email.

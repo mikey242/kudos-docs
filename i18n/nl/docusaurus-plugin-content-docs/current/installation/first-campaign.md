@@ -6,6 +6,8 @@ sidebar_position: 4
 
 Voordat je donaties kunt ontvangen, moet je een campagne aanmaken. Campagnes bieden een manier om je donaties te organiseren in specifieke projecten of doelen. Elke campagne kan uitgebreid worden aangepast aan jouw wensen, maar in deze snelle handleiding laten we de meeste instellingen op hun standaardwaarde. Voor veel mensen is één campagne voldoende, maar als je je donaties wilt opdelen in groepen, kunnen meerdere campagnes dit een stuk eenvoudiger maken.
 
+Nieuwe installaties bevatten al een campagne die klaar is voor gebruik. Je kunt die gebruiken en meteen doorgaan naar [het formulier op je website plaatsen](#het-formulier-op-je-website-plaatsen), of zelf een campagne aanmaken zoals hieronder beschreven.
+
 ---
 
 ## Een campagne aanmaken
@@ -49,7 +51,7 @@ Om te beginnen, ga naar het **Pagina’s/Berichten** menu en bewerk de gewenste 
 
 ![Blok Kiezer Dialoog](../../../../../static/img/nl/block-editor-choose-kudos.png)
 
-Kies nu de campagne die je zojuist hebt aangemaakt in de zijbalk aan de rechterkant. Dat is alles! De **Doneer Nu**-knop zou nu zichtbaar moeten zijn en je hoeft alleen nog maar op opslaan te klikken.
+Kies nu de campagne die je zojuist hebt aangemaakt in de zijbalk aan de rechterkant. Dat is alles! De knop **Doneer nu** zou nu zichtbaar moeten zijn en je hoeft alleen nog maar op opslaan te klikken. Laat je de knoptekst leeg, dan verschijnt *Doneer nu* in de taal van de pagina.
 
 ## Volgende stap
 

@@ -13,9 +13,11 @@ Once you have [installed](./install.md) and activated Kudos Donations, the next 
 Visit the **Donations** menu in the WordPress admin. A banner at the top guides you through the setup steps:
 
 1. **Choose a payment provider** - pick Mollie or Stripe.
-2. **Enter live API key** - so Kudos Donations can communicate with your account.
-3. **Switch to live mode** - once you have checked that everything works.
-4. **Create a campaign** - see [Your first campaign](./first-campaign.md).
+2. **Connect Mollie** (or **Connect Stripe**) - add a test API key to try everything out before going live.
+3. **Add to your site** - place the donation form on a page, see [Your first campaign](./first-campaign.md). This step completes once the form appears on your site.
+4. **Go live** - make a test donation to check that everything works, then add your live API key once your account is verified and switch to live mode.
+
+New installations come with a ready-to-use campaign, so you can add the form to your site and try a test donation straight away.
 
 Clicking a step takes you to the right place in the settings. You can also find all payment settings under **Donations > Settings > Payment**.
 
@@ -93,4 +95,4 @@ With Stripe, recurring payments are available on all accounts.
 
 ## Next step
 
-Once your provider is connected and in live mode, you are ready to [create your first campaign](./first-campaign.md).
+Once your provider is connected, [add the donation form to your site](./first-campaign.md).

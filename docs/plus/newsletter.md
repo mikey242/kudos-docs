@@ -29,7 +29,7 @@ When the newsletter option is enabled, the donation form shows an opt-in checkbo
 5. Turn on **Enable** under **Newsletter provider** to show the opt-in checkbox on your donation forms.
 6. Optionally change the **Checkbox text** and save your settings.
 
-If you add or rename lists at your provider later, click the **Refresh** button next to the list to load them again. **Reset** clears the stored API key, for example to connect a different account.
+If you add or rename lists at your provider later, click the **Refresh** button next to the list to load them again. Once saved, the API key is shown as saved rather than in full. **Reset** asks for confirmation, then clears the stored API key and the provider's lists, for example to connect a different account.
 
 ## Checkbox text
 

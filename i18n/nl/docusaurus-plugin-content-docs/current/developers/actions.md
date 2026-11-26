@@ -94,6 +94,28 @@ function kudos_on_subscription_cancelled( int $subscription_id, ?int $donor_id )
 add_action( 'kudos_subscription_cancelled', 'kudos_on_subscription_cancelled', 10, 2 );
 ```
 
+### kudos_$\{entity}_saved
+
+Wordt geactiveerd nadat een campagne, transactie, donateur of abonnement is aangemaakt of bijgewerkt. `$entity` is `campaign`, `transaction`, `donor` of `subscription`. Geeft toegang tot het ID van het opgeslagen item.
+
+```php title="functions.php"
+function kudos_on_campaign_saved( int $campaign_id ) {
+    // Je eigen code hier.
+}
+add_action( 'kudos_campaign_saved', 'kudos_on_campaign_saved' );
+```
+
+### kudos_$\{entity}_deleted
+
+Wordt geactiveerd nadat een campagne, transactie, donateur of abonnement is verwijderd. `$entity` is `campaign`, `transaction`, `donor` of `subscription`. Geeft toegang tot het ID van het verwijderde item.
+
+```php title="functions.php"
+function kudos_on_campaign_deleted( int $campaign_id ) {
+    // Je eigen code hier.
+}
+add_action( 'kudos_campaign_deleted', 'kudos_on_campaign_deleted' );
+```
+
 ## Alleen voor gevorderd gebruik
 
 :::warning

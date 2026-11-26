@@ -19,3 +19,8 @@ The larger text at the top of each section.
 ## Text
 
 The smaller text which acts as a brief description of the section.
+:::tip
+
+On a multilingual site, this text can be translated with WPML or Polylang. See [Multilingual sites](./translating.md).
+
+:::
