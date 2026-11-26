@@ -12,9 +12,9 @@ Nieuwe installaties bevatten al een campagne die klaar is voor gebruik. Je kunt 
 
 ## Een campagne aanmaken
 
-Om je eerste campagne te maken, ga je naar de pagina **Campagnes** onder **Donaties > Campagnes**. Je wordt dan begroet door het volgende scherm:
+Om je eerste campagne te maken, ga je naar de pagina **Campagnes** onder **Donaties > Campagnes**. Hier staan je campagnes, te beginnen met de campagne die is aangemaakt toen je Kudos Donations installeerde:
 
-![Lege Campagnes Pagina](../../../../../static/img/nl/campaigns-blank.png)
+![Campagnes Pagina](../../../../../static/img/nl/campaigns-list.png)
 
 Op deze pagina klik je rechtsboven in de header op de knop **Nieuwe campagne**. Hiermee maak je een nieuwe campagne met alle **standaard** instellingen. Voor nu gaan we alleen een unieke naam invoeren bij de optie **Campagnenaam**. Zodra je iets wijzigt, verschijnt onderaan het scherm een balk met **Niet-opgeslagen wijzigingen**; klik daarin op **Opslaan** om de campagne op te slaan (of op **Verwerpen** om je wijzigingen ongedaan te maken).
 

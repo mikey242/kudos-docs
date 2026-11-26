@@ -12,9 +12,9 @@ New installations already come with a ready-to-use campaign. You can use that on
 
 ## Creating a campaign
 
-To create your first campaign you will need to visit the **Campaigns** page located at **Donations > Campaigns**. You will then be greeted by the following screen:
+To create your first campaign you will need to visit the **Campaigns** page located at **Donations > Campaigns**. It lists your campaigns, starting with the one created when you installed Kudos Donations:
 
-![Empty Campaigns Page](../../static/img/en/campaigns-blank.png)
+![Campaigns Page](../../static/img/en/campaigns-list.png)
 
 From this page click on the **New campaign** button in the header at the top right. This will create a new campaign with all the **default** settings. For now, all we are going to do is give it a unique name under the **Campaign name** option. As soon as you change something, a bar saying **Unsaved changes** appears at the bottom of the screen; click its **Save** button to save the campaign (or **Discard** to undo your changes).
 

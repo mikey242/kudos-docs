@@ -10,7 +10,7 @@ Het tabblad **Algemeen** bevat de algemene instellingen van je campagne, zoals d
 
 ## Campagnedetails
 
-![Campagnedetails](../../../../../static/img/en/campaign-campaign-details.png)
+![Campagnedetails](../../../../../static/img/nl/campaign-campaign-details.png)
 
 ### Campagne naam
 
@@ -54,7 +54,7 @@ Kies een kleur uit het palet of een eigen kleur (door op de grote kleurenbalk te
 
 Nadat de donateur bij de betaalprovider heeft betaald, keert hij terug naar je website. Standaard komt de donateur terug op de pagina waar het donatieformulier stond. Met de instellingen hieronder kun je een bedankbericht tonen en/of de donateur naar een andere pagina sturen.
 
-![Na betaling](../../../../../static/img/en/campaign-after-payment.png)
+![Na betaling](../../../../../static/img/nl/campaign-after-payment.png)
 
 ### Toon terugkeerbericht
 
