@@ -37,6 +37,31 @@ Log in als beheerder en bekijk de pagina: in plaats van het formulier toont Kudo
 - Controleer of je [betaalprovider](/docs/installation/payment-provider) gekoppeld is en of er in het blok of de shortcode een campagne is gekozen.
 - Werkt het formulier nog steeds niet, bijvoorbeeld omdat een pagebuilder of thema het op een ongebruikelijke manier toevoegt, zet dan **Laad altijd assets** aan onder [Geavanceerd](/docs/settings/advanced).
 
+### Het formulier verschijnt pas na scrollen of klikken, of helemaal niet
+
+Dit komt meestal door een plugin voor snelheidsoptimalisatie die JavaScript uitstelt of samenvoegt, zoals WP Rocket, LiteSpeed Cache of Autoptimize. Het donatieformulier wordt door JavaScript opgebouwd, dus het verschijnt pas als dat is uitgevoerd.
+
+Sluit Kudos Donations en de WordPress-scripts die het gebruikt uit van deze opties, door deze twee regels aan de uitzonderingenlijst van de plugin toe te voegen:
+
+```
+kudos
+/wp-includes/js/dist/
+```
+
+- **WP Rocket:** *File Optimization → Delay JavaScript execution → Excluded JavaScript Files*. Laadt het formulier nog steeds laat, voeg ze dan ook toe onder *Load JavaScript deferred → Excluded JavaScript Files*.
+- **LiteSpeed Cache:** *Page Optimization → JS Settings*. Voeg ze toe aan *JS Deferred / Delayed Excludes*, en aan *JS Excludes* als *JS Combine* aan staat.
+- **Autoptimize:** *JS, CSS & HTML → Exclude scripts from Autoptimize*.
+
+Leeg daarna de cache van de plugin en bekijk de pagina in een privévenster.
+
+### Het formulier ziet er ongestijld of kapot uit
+
+Het stylesheet van het formulier kon niet worden geladen, dus het formulier wordt zonder opmaak getoond. Veelvoorkomende oorzaken zijn een cache of CDN die na een update een verouderde pagina toont, of een beveiligings- of optimalisatieplugin die het bestand blokkeert.
+
+- Leeg de cache van je cacheplugin en eventuele CDN-cache, en laad de pagina opnieuw.
+- Zoek in de ontwikkelaarsconsole van je browser naar een foutmelding die begint met **Kudos Donations: failed to load**. Die laat zien welk bestand niet geladen kon worden.
+- Voegt een plugin CSS-bestanden samen of verplaatst die ze, sluit `kudos` dan uit van die optie.
+
 ### Terugkerende donaties zijn niet beschikbaar
 
 Je betaalprovider moet terugkerende betalingen op je account ondersteunen. Bij Mollie moet SEPA-incasso, creditcard of PayPal actief zijn; bij Stripe is het op alle accounts beschikbaar. Zie [Terugkerende betalingen](/docs/installation/payment-provider#recurring-payments).

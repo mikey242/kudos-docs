@@ -37,6 +37,31 @@ Log in as an administrator and visit the page: instead of the form, Kudos Donati
 - Check that your [payment provider](/docs/installation/payment-provider) is connected and that the block or shortcode has a campaign selected.
 - If the form still doesn't work, for example because a page builder or theme adds it in an unusual way, turn on **Always load assets** under [Advanced settings](/docs/settings/advanced).
 
+### The form only appears after scrolling or clicking, or not at all
+
+This usually comes from a performance plugin that delays or combines JavaScript, such as WP Rocket, LiteSpeed Cache or Autoptimize. The donation form is built by JavaScript, so it can only appear once that has run.
+
+Exclude Kudos Donations and the WordPress scripts it uses from these options by adding these two lines to the plugin's exclusion list:
+
+```
+kudos
+/wp-includes/js/dist/
+```
+
+- **WP Rocket:** *File Optimization → Delay JavaScript execution → Excluded JavaScript Files*. If the form still loads late, also add them under *Load JavaScript deferred → Excluded JavaScript Files*.
+- **LiteSpeed Cache:** *Page Optimization → JS Settings*. Add them to *JS Deferred / Delayed Excludes*, and to *JS Excludes* if *JS Combine* is on.
+- **Autoptimize:** *JS, CSS & HTML → Exclude scripts from Autoptimize*.
+
+Clear the plugin's cache afterwards and check the page in a private window.
+
+### The form looks unstyled or broken
+
+The form's stylesheet couldn't be loaded, so the form shows without its styling. Common causes are a cache or CDN serving an outdated page after an update, or a security or optimisation plugin blocking the file.
+
+- Clear your caching plugin's cache and any CDN cache, then reload the page.
+- In your browser's developer console, look for an error starting with **Kudos Donations: failed to load**. It shows which file couldn't be loaded.
+- If a plugin combines or moves CSS files, exclude `kudos` from that option.
+
 ### Recurring donations are not available
 
 Your payment provider needs to support recurring payments on your account. With Mollie this requires SEPA Direct Debit, credit card or PayPal to be enabled; with Stripe it is available on all accounts. See [Recurring payments](/docs/installation/payment-provider#recurring-payments).
