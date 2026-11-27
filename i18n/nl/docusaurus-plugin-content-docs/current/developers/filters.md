@@ -8,7 +8,7 @@ sidebar_position: 2
 
 :::info
 
-De filters `kudos_payment_description` en `kudos_frequency_options` bestaan niet meer. Betalingen worden nu omschreven met de titel van de transactie, en de frequentie-opties voor terugkerende donaties zijn een instelling per campagne, die [Kudos Donations Plus](/docs/plus/recurring-options) toevoegt.
+De filters `kudos_payment_description` en `kudos_frequency_options` bestaan niet meer. Betalingen worden nu omschreven met de naam van de campagne (Mollie-abonnementen voegen hun referentie toe, bijv. "Save the Whales (ksu_202612)"), en de frequentie-opties voor terugkerende donaties zijn een instelling per campagne, die [Kudos Donations Plus](/docs/plus/recurring-options) toevoegt.
 
 :::
 

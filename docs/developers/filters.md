@@ -8,7 +8,7 @@ sidebar_position: 2
 
 :::info
 
-The `kudos_payment_description` and `kudos_frequency_options` filters no longer exist. Payments are now described with the transaction's title, and the frequency options for recurring donations are a setting of each campaign, provided by [Kudos Donations Plus](../plus/recurring-options.md).
+The `kudos_payment_description` and `kudos_frequency_options` filters no longer exist. Payments are now described with the campaign's name (Mollie subscriptions add their reference, e.g. "Save the Whales (ksu_202612)"), and the frequency options for recurring donations are a setting of each campaign, provided by [Kudos Donations Plus](../plus/recurring-options.md).
 
 :::
 
