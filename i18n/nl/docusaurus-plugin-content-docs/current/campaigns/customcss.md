@@ -19,29 +19,28 @@ Let op: deze aanpassingen gelden alleen voor Kudos Donations en de huidige campa
 Een paar voorbeelden van aanpassingen:
 
 ```css title=""
-/* Wijzig het lettertype van de titels in alle onderdelen. */
+/* Wijzig het lettertype van de titels in alle stappen. */
 h2.title {
-    font-family: "Times New Roman",serif;
+    font-family: "Times New Roman", serif;
 }
 
-/* Wijzig het lettertype van de titel alleen in het overzicht. */
-.section-summary h2.title {
-    font-family: "Droid Sans", serif;
+/* Wijzig de achtergrond van het overzicht in de laatste stap. */
+.kudos_summary {
+    background: #fff7e0;
 }
 
-/* Wijzig de kleur van de tekst */
+/* Wijzig de kleur van de tekst onder de titels. */
 .body {
     color: #205d3b;
 }
 
-/* Maak de knoppen in het formulier vierkant */
-form .button {
+/* Maak de knoppen onderaan het formulier vierkant. */
+#form-buttons button {
     border-radius: 0;
 }
 
-/* Maak alle invoervelden vierkant (niet afgerond) */
-.field .control,
-.field .control span {
+/* Maak de invoervelden, bedragknoppen en selectievakjes vierkant (niet afgerond). */
+.field .control {
     border-radius: 0;
 }
 ```

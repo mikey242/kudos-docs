@@ -19,29 +19,28 @@ Remember: These customisations will only apply to Kudos Donations and the curren
 Here are a few examples of some customizations you can make:
 
 ```css title=""
-/* Change title font for all sections. */
+/* Change the title font in all steps. */
 h2.title {
-    font-family: "Times New Roman",serif;
+    font-family: "Times New Roman", serif;
 }
 
-/* Change title font only for the Summary section. */
-.section-summary h2.title {
-    font-family: "Droid Sans", serif;
+/* Change the background of the summary in the last step. */
+.kudos_summary {
+    background: #fff7e0;
 }
 
-/* Change color of body text */
+/* Change the colour of the text under the titles. */
 .body {
     color: #205d3b;
 }
 
-/* Make form buttons square */
-form .button {
+/* Make the Back, Next and Submit buttons square. */
+#form-buttons button {
     border-radius: 0;
 }
 
-/* Make all inputs squared (not rounded) */
-.field .control,
-.field .control span {
+/* Make the input fields, amount buttons and checkboxes square (not rounded). */
+.field .control {
     border-radius: 0;
 }
 ```
